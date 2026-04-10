@@ -3,9 +3,9 @@ metadata:
   name: spring-boot-testcontainers
 projects:
   - name: spring-boot-testcontainers
-    source:
-      type: git
-      location: https://github.com/wael2000/testcontainers-java-spring-boot-quickstar
+    git:
+      remotes:
+        origin: https://github.com/wael2000/testcontainers-java-spring-boot-quickstar
 components:
   - name: tools
     container:
