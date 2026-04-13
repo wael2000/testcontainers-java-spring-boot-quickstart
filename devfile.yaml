@@ -5,7 +5,7 @@ projects:
   - name: spring-boot-testcontainers
     git:
       remotes:
-        origin: https://github.com/wael2000/testcontainers-java-spring-boot-quickstar
+        origin: https://github.com/wael2000/testcontainers-java-spring-boot-quickstart
 components:
   - name: tools
     container:
